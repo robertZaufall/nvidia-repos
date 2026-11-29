@@ -32,6 +32,7 @@ import subprocess
 import sys
 import time
 from typing import Any
+from http.client import RemoteDisconnected
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -341,7 +342,7 @@ class GitHubClient:
                     continue
                 detail = exc.read().decode("utf-8", errors="replace")[:300]
                 raise RuntimeError(f"GitHub API failed for {url}: HTTP {exc.code}: {detail}") from exc
-            except URLError as exc:
+            except (RemoteDisconnected, URLError, TimeoutError) as exc:
                 if attempt < 3:
                     time.sleep(2 * (attempt + 1))
                     continue
@@ -565,6 +566,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "flashdreams": "graphics-vision-media",
         "go-nvml": "gpu-systems",
         "jax-toolbox": "ai-llm",
+        # Evidence 2026-11-29: Kumo Engine is the NVIDIA Kumo predictive-AI library for
+        # tabular/relational data (GNN over warehouse tables, Snowflake/Databricks); sibling
+        # of structured-data-models, not LLM tooling.
+        "kumo-engine": "data-analytics",
         # Evidence 2026-10-30: CUDA/MPI/NCCL/NVSHMEM multi-GPU programming examples;
         # the "models" substring pulled it into AI, LLM & Model Tooling.
         "multi-gpu-programming-models": "gpu-systems",
