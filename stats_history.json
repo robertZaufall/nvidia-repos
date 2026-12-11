@@ -96110,18 +96110,18 @@
         },
         "NVIDIA/DALI": {
           "forks": 694,
-          "pushed_at": "2026-12-10T17:28:01Z",
+          "pushed_at": "2026-12-11T10:29:32Z",
           "stars": 5810
         },
         "NVIDIA/DCGM": {
           "forks": 120,
-          "pushed_at": "2026-12-03T18:00:09Z",
+          "pushed_at": "2026-12-11T06:42:45Z",
           "stars": 829
         },
         "NVIDIA/DLSS": {
           "forks": 142,
           "pushed_at": "2026-10-16T16:07:09Z",
-          "stars": 1731
+          "stars": 1734
         },
         "NVIDIA/Deep-Learning-Accelerator-SW": {
           "forks": 28,
@@ -96135,37 +96135,37 @@
         },
         "NVIDIA/Fuser": {
           "forks": 84,
-          "pushed_at": "2026-12-11T00:59:17Z",
+          "pushed_at": "2026-12-11T09:21:05Z",
           "stars": 409
         },
         "NVIDIA/G-Assist": {
-          "forks": 43,
+          "forks": 44,
           "pushed_at": "2026-09-30T05:27:31Z",
           "stars": 255
         },
         "NVIDIA/GenerativeAIExamples": {
           "forks": 1112,
           "pushed_at": "2026-12-07T16:39:19Z",
-          "stars": 4256
+          "stars": 4255
         },
         "NVIDIA/GeoNeMo": {
           "forks": 43,
           "pushed_at": "2026-12-01T14:14:27Z",
-          "stars": 304
+          "stars": 307
         },
         "NVIDIA/Isaac-GR00T": {
-          "forks": 1563,
+          "forks": 1562,
           "pushed_at": "2026-12-08T17:45:23Z",
-          "stars": 8464
+          "stars": 8467
         },
         "NVIDIA/IsaacCapture": {
           "forks": 120,
-          "pushed_at": "2026-12-11T05:42:29Z",
-          "stars": 462
+          "pushed_at": "2026-12-11T09:23:06Z",
+          "stars": 464
         },
         "NVIDIA/JAX-Toolbox": {
           "forks": 86,
-          "pushed_at": "2026-12-10T19:17:21Z",
+          "pushed_at": "2026-12-11T08:57:17Z",
           "stars": 441
         },
         "NVIDIA/MatX": {
@@ -96179,14 +96179,14 @@
           "stars": 395
         },
         "NVIDIA/Megatron-LM": {
-          "forks": 4853,
-          "pushed_at": "2026-12-11T05:43:43Z",
-          "stars": 18680
+          "forks": 4860,
+          "pushed_at": "2026-12-11T11:53:21Z",
+          "stars": 18684
         },
         "NVIDIA/Model-Optimizer": {
-          "forks": 873,
-          "pushed_at": "2026-12-11T01:09:43Z",
-          "stars": 5772
+          "forks": 874,
+          "pushed_at": "2026-12-11T10:40:55Z",
+          "stars": 5773
         },
         "NVIDIA/NVFlare": {
           "forks": 327,
@@ -96195,8 +96195,8 @@
         },
         "NVIDIA/NVSentinel": {
           "forks": 197,
-          "pushed_at": "2026-12-11T05:14:24Z",
-          "stars": 461
+          "pushed_at": "2026-12-11T11:12:17Z",
+          "stars": 462
         },
         "NVIDIA/NVTX": {
           "forks": 86,
@@ -96205,7 +96205,7 @@
         },
         "NVIDIA/NeMo-Relay": {
           "forks": 134,
-          "pushed_at": "2026-12-11T05:58:44Z",
+          "pushed_at": "2026-12-11T11:48:20Z",
           "stars": 285
         },
         "NVIDIA/NeMo-Retriever": {
@@ -96214,9 +96214,9 @@
           "stars": 3021
         },
         "NVIDIA/NeMo-Speech.cpp": {
-          "forks": 70,
-          "pushed_at": "2026-12-08T07:07:34Z",
-          "stars": 290
+          "forks": 71,
+          "pushed_at": "2026-12-11T12:14:16Z",
+          "stars": 291
         },
         "NVIDIA/NeMo-text-processing": {
           "forks": 203,
@@ -96224,8 +96224,8 @@
           "stars": 522
         },
         "NVIDIA/NemoClaw": {
-          "forks": 3255,
-          "pushed_at": "2026-12-11T05:52:18Z",
+          "forks": 3252,
+          "pushed_at": "2026-12-11T10:33:16Z",
           "stars": 23191
         },
         "NVIDIA/OSMO": {
@@ -96240,28 +96240,28 @@
         },
         "NVIDIA/Personal-AI-Router": {
           "forks": 323,
-          "pushed_at": "2026-12-10T14:41:03Z",
+          "pushed_at": "2026-12-11T11:14:32Z",
           "stars": 1837
         },
         "NVIDIA/RULER": {
           "forks": 150,
           "pushed_at": "2026-11-03T17:25:22Z",
-          "stars": 1651
+          "stars": 1652
         },
         "NVIDIA/SkillEvaluator": {
-          "forks": 469,
+          "forks": 470,
           "pushed_at": "2026-12-11T04:06:15Z",
           "stars": 4932
         },
         "NVIDIA/SkillSpector": {
-          "forks": 2677,
+          "forks": 2678,
           "pushed_at": "2026-12-11T04:41:07Z",
-          "stars": 29425
+          "stars": 29449
         },
         "NVIDIA/TensorRT": {
           "forks": 2440,
           "pushed_at": "2026-12-07T17:24:32Z",
-          "stars": 13515
+          "stars": 13514
         },
         "NVIDIA/TensorRT-Edge-LLM": {
           "forks": 157,
@@ -96269,14 +96269,14 @@
           "stars": 669
         },
         "NVIDIA/TensorRT-LLM": {
-          "forks": 3019,
-          "pushed_at": "2026-12-11T05:47:36Z",
-          "stars": 15248
+          "forks": 3020,
+          "pushed_at": "2026-12-11T10:28:29Z",
+          "stars": 15250
         },
         "NVIDIA/TensorRT-Model-Connect": {
           "forks": 88,
-          "pushed_at": "2026-12-11T05:47:15Z",
-          "stars": 310
+          "pushed_at": "2026-12-11T11:15:27Z",
+          "stars": 311
         },
         "NVIDIA/TileGym": {
           "forks": 94,
@@ -96284,8 +96284,8 @@
           "stars": 852
         },
         "NVIDIA/TransformerEngine": {
-          "forks": 921,
-          "pushed_at": "2026-12-11T01:12:44Z",
+          "forks": 920,
+          "pushed_at": "2026-12-11T07:09:55Z",
           "stars": 3634
         },
         "NVIDIA/VisRTX": {
@@ -96299,14 +96299,14 @@
           "stars": 2293
         },
         "NVIDIA/aerial-cuda-accelerated-ran": {
-          "forks": 212,
+          "forks": 213,
           "pushed_at": "2026-12-08T17:54:43Z",
-          "stars": 734
+          "stars": 736
         },
         "NVIDIA/aicr": {
-          "forks": 154,
-          "pushed_at": "2026-12-11T05:43:56Z",
-          "stars": 496
+          "forks": 155,
+          "pushed_at": "2026-12-11T11:37:51Z",
+          "stars": 497
         },
         "NVIDIA/aistore": {
           "forks": 306,
@@ -96321,12 +96321,12 @@
         "NVIDIA/asset-harvester": {
           "forks": 27,
           "pushed_at": "2026-11-13T16:37:40Z",
-          "stars": 285
+          "stars": 286
         },
         "NVIDIA/auto-ontology": {
-          "forks": 1834,
+          "forks": 1838,
           "pushed_at": "2026-12-10T19:14:45Z",
-          "stars": 19899
+          "stars": 19924
         },
         "NVIDIA/auto-ontology-eval": {
           "forks": 49,
@@ -96335,13 +96335,13 @@
         },
         "NVIDIA/cccl": {
           "forks": 585,
-          "pushed_at": "2026-12-11T05:59:05Z",
+          "pushed_at": "2026-12-11T12:01:43Z",
           "stars": 2603
         },
         "NVIDIA/cosmos": {
-          "forks": 987,
-          "pushed_at": "2026-12-11T05:35:15Z",
-          "stars": 12589
+          "forks": 986,
+          "pushed_at": "2026-12-11T07:04:47Z",
+          "stars": 12595
         },
         "NVIDIA/cosmos-curator": {
           "forks": 52,
@@ -96349,8 +96349,8 @@
           "stars": 333
         },
         "NVIDIA/cosmos-framework": {
-          "forks": 232,
-          "pushed_at": "2026-12-11T05:09:40Z",
+          "forks": 233,
+          "pushed_at": "2026-12-11T10:50:25Z",
           "stars": 691
         },
         "NVIDIA/cuCollections": {
@@ -96380,7 +96380,7 @@
         },
         "NVIDIA/cuda-python": {
           "forks": 357,
-          "pushed_at": "2026-12-11T05:29:47Z",
+          "pushed_at": "2026-12-11T06:56:59Z",
           "stars": 3435
         },
         "NVIDIA/cuda-q-academic": {
@@ -96389,19 +96389,19 @@
           "stars": 428
         },
         "NVIDIA/cuda-quantum": {
-          "forks": 515,
-          "pushed_at": "2026-12-11T04:02:31Z",
-          "stars": 1219
+          "forks": 516,
+          "pushed_at": "2026-12-11T08:04:37Z",
+          "stars": 1220
         },
         "NVIDIA/cuda-rust": {
           "forks": 401,
-          "pushed_at": "2026-12-10T05:11:57Z",
-          "stars": 4184
+          "pushed_at": "2026-12-11T06:50:04Z",
+          "stars": 4185
         },
         "NVIDIA/cuda-samples": {
           "forks": 2464,
           "pushed_at": "2026-11-04T20:53:59Z",
-          "stars": 9846
+          "stars": 9847
         },
         "NVIDIA/cuda-tile": {
           "forks": 98,
@@ -96410,28 +96410,28 @@
         },
         "NVIDIA/cudf": {
           "forks": 1180,
-          "pushed_at": "2026-12-11T05:34:24Z",
-          "stars": 9826
+          "pushed_at": "2026-12-11T11:55:01Z",
+          "stars": 9827
         },
         "NVIDIA/cudf-spark": {
           "forks": 350,
-          "pushed_at": "2026-12-11T04:36:02Z",
+          "pushed_at": "2026-12-11T11:11:02Z",
           "stars": 1023
         },
         "NVIDIA/cudnn-frontend": {
-          "forks": 362,
-          "pushed_at": "2026-12-11T05:41:58Z",
+          "forks": 360,
+          "pushed_at": "2026-12-11T11:51:56Z",
           "stars": 1028
         },
         "NVIDIA/cuml": {
           "forks": 689,
           "pushed_at": "2026-12-11T04:06:18Z",
-          "stars": 5339
+          "stars": 5340
         },
         "NVIDIA/cuopt": {
           "forks": 271,
-          "pushed_at": "2026-12-11T00:12:01Z",
-          "stars": 1149
+          "pushed_at": "2026-12-11T11:12:55Z",
+          "stars": 1150
         },
         "NVIDIA/cuopt-examples": {
           "forks": 91,
@@ -96440,23 +96440,23 @@
         },
         "NVIDIA/cutile-python": {
           "forks": 168,
-          "pushed_at": "2026-12-10T11:40:40Z",
-          "stars": 2182
+          "pushed_at": "2026-12-11T11:18:08Z",
+          "stars": 2184
         },
         "NVIDIA/cutlass": {
-          "forks": 2220,
+          "forks": 2219,
           "pushed_at": "2026-12-11T04:54:26Z",
           "stars": 10830
         },
         "NVIDIA/cuvs": {
           "forks": 277,
-          "pushed_at": "2026-12-11T03:26:29Z",
+          "pushed_at": "2026-12-11T09:54:30Z",
           "stars": 918
         },
         "NVIDIA/dcgm-exporter": {
           "forks": 371,
           "pushed_at": "2026-12-01T13:11:59Z",
-          "stars": 1952
+          "stars": 1953
         },
         "NVIDIA/deepops": {
           "forks": 366,
@@ -96494,14 +96494,14 @@
           "stars": 550
         },
         "NVIDIA/garak": {
-          "forks": 1599,
+          "forks": 1602,
           "pushed_at": "2026-12-09T20:55:41Z",
-          "stars": 10396
+          "stars": 10401
         },
         "NVIDIA/gdrcopy": {
           "forks": 204,
           "pushed_at": "2026-11-17T02:14:10Z",
-          "stars": 1451
+          "stars": 1452
         },
         "NVIDIA/gds-nvidia-fs": {
           "forks": 74,
@@ -96520,7 +96520,7 @@
         },
         "NVIDIA/gpu-operator": {
           "forks": 611,
-          "pushed_at": "2026-12-11T06:02:21Z",
+          "pushed_at": "2026-12-11T09:13:41Z",
           "stars": 3007
         },
         "NVIDIA/hpc-container-maker": {
@@ -96530,8 +96530,8 @@
         },
         "NVIDIA/hyperflare-inference": {
           "forks": 179,
-          "pushed_at": "2026-12-11T04:54:53Z",
-          "stars": 977
+          "pushed_at": "2026-12-11T12:02:56Z",
+          "stars": 979
         },
         "NVIDIA/instant-nurec": {
           "forks": 28,
@@ -96540,7 +96540,7 @@
         },
         "NVIDIA/k8s-device-plugin": {
           "forks": 893,
-          "pushed_at": "2026-12-10T07:52:37Z",
+          "pushed_at": "2026-12-11T06:56:14Z",
           "stars": 3942
         },
         "NVIDIA/kubevirt-gpu-device-plugin": {
@@ -96570,7 +96570,7 @@
         },
         "NVIDIA/makani": {
           "forks": 89,
-          "pushed_at": "2026-12-09T15:16:58Z",
+          "pushed_at": "2026-12-11T11:26:21Z",
           "stars": 410
         },
         "NVIDIA/mig-parted": {
@@ -96584,18 +96584,18 @@
           "stars": 919
         },
         "NVIDIA/nccl": {
-          "forks": 1523,
+          "forks": 1522,
           "pushed_at": "2026-12-08T20:07:15Z",
-          "stars": 5292
+          "stars": 5293
         },
         "NVIDIA/nccl-tests": {
-          "forks": 415,
+          "forks": 416,
           "pushed_at": "2026-11-24T03:32:29Z",
           "stars": 1718
         },
         "NVIDIA/ncore": {
           "forks": 37,
-          "pushed_at": "2026-12-10T13:15:11Z",
+          "pushed_at": "2026-12-11T11:08:19Z",
           "stars": 203
         },
         "NVIDIA/nim-deploy": {
@@ -96605,7 +96605,7 @@
         },
         "NVIDIA/nsight-python": {
           "forks": 25,
-          "pushed_at": "2026-12-11T04:51:14Z",
+          "pushed_at": "2026-12-11T06:23:46Z",
           "stars": 304
         },
         "NVIDIA/numba-cuda": {
@@ -96664,7 +96664,7 @@
           "stars": 606
         },
         "NVIDIA/nvshmem": {
-          "forks": 118,
+          "forks": 119,
           "pushed_at": "2026-12-07T21:40:57Z",
           "stars": 613
         },
@@ -96674,19 +96674,19 @@
           "stars": 325
         },
         "NVIDIA/open-gpu-kernel-modules": {
-          "forks": 2049,
+          "forks": 2051,
           "pushed_at": "2026-12-04T21:19:21Z",
           "stars": 17720
         },
         "NVIDIA/personaplex": {
           "forks": 1681,
           "pushed_at": "2026-11-30T02:03:01Z",
-          "stars": 12451
+          "stars": 12452
         },
         "NVIDIA/physicsnemo": {
           "forks": 870,
-          "pushed_at": "2026-12-11T05:24:42Z",
-          "stars": 3560
+          "pushed_at": "2026-12-11T07:17:08Z",
+          "stars": 3562
         },
         "NVIDIA/raft": {
           "forks": 263,
@@ -96695,18 +96695,18 @@
         },
         "NVIDIA/recsys-examples": {
           "forks": 99,
-          "pushed_at": "2026-12-09T10:37:04Z",
+          "pushed_at": "2026-12-11T07:03:31Z",
           "stars": 373
         },
         "NVIDIA/simready-foundation": {
           "forks": 31,
           "pushed_at": "2026-12-10T18:24:26Z",
-          "stars": 213
+          "stars": 214
         },
         "NVIDIA/skills": {
           "forks": 609,
           "pushed_at": "2026-12-10T22:00:06Z",
-          "stars": 4425
+          "stars": 4427
         },
         "NVIDIA/soma-retargeter": {
           "forks": 116,
@@ -96714,13 +96714,13 @@
           "stars": 776
         },
         "NVIDIA/stdexec": {
-          "forks": 289,
-          "pushed_at": "2026-12-11T04:20:07Z",
+          "forks": 288,
+          "pushed_at": "2026-12-11T06:33:59Z",
           "stars": 2515
         },
         "NVIDIA/structured-data-models": {
           "forks": 64,
-          "pushed_at": "2026-12-11T05:35:39Z",
+          "pushed_at": "2026-12-11T12:06:17Z",
           "stars": 566
         },
         "NVIDIA/tilus": {
@@ -96730,7 +96730,7 @@
         },
         "NVIDIA/torch-harmonics": {
           "forks": 78,
-          "pushed_at": "2026-12-10T11:08:50Z",
+          "pushed_at": "2026-12-11T10:47:41Z",
           "stars": 734
         },
         "NVIDIA/trt-samples-for-hackathon-cn": {
@@ -96740,8 +96740,8 @@
         },
         "NVIDIA/warp": {
           "forks": 750,
-          "pushed_at": "2026-12-11T05:41:33Z",
-          "stars": 7435
+          "pushed_at": "2026-12-11T12:00:48Z",
+          "stars": 7436
         },
         "dusty-nv/jetson-containers": {
           "forks": 853,

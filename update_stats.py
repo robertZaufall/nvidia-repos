@@ -573,6 +573,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         # Evidence 2026-10-30: CUDA/MPI/NCCL/NVSHMEM multi-GPU programming examples;
         # the "models" substring pulled it into AI, LLM & Model Tooling.
         "multi-gpu-programming-models": "gpu-systems",
+        # Evidence 2026-12-11: Megatron-LM (distributed LLM pre/post-training) gained a
+        # "vision-language-model" topic upstream and the "vision" term moved it into
+        # Graphics, Vision & Media.
+        "megatron-lm": "ai-llm",
         "mig-parted": "cloud-infra",  # declarative node/cluster MIG config used by the GPU Operator stack
         "nemoclaw": "ai-llm",
         "nsight-python": "gpu-systems",
